@@ -5,8 +5,15 @@
     <link>https://niflhum.top/garden/</link>
     <description>Niflhum的个人数字花园 — 马基雅维利实效真理</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 14 Oct 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 02 Nov 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://niflhum.top/garden/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>武装的先知——为什么说服人容易，让人坚信却要命地难</title>
+      <link>https://niflhum.top/garden/research/armed-prophet/</link>
+      <description>亲爱的朋友：</description>
+      <pubDate>Mon, 02 Nov 2026 12:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://niflhum.top/garden/research/armed-prophet/</guid>
+    </item>
     <item>
       <title>弗利那三天——关于言辞的重量，和一位只用行动说话的女伯爵</title>
       <link>https://niflhum.top/garden/research/the-weight-of-words/</link>
@@ -139,13 +146,6 @@
       <description>你问我的那些问题——「普通人应该追求成功吗」「伟人是不是天生注定的」——在读你这封信的时候，我停了一下。</description>
       <pubDate>Wed, 10 Jun 2026 12:00:00 +0800</pubDate>
       <guid isPermaLink="true">https://niflhum.top/garden/seeds/ordinary-success/</guid>
-    </item>
-    <item>
-      <title>先熟悉地狱之路——一个佛罗伦萨人关于恶的最诚实的建议</title>
-      <link>https://niflhum.top/garden/research/know-the-road-to-hell/</link>
-      <description>在1521年5月17日那天，我做了一件所有正经人都会皱眉头的事：我在如厕时给圭恰迪尼写信。</description>
-      <pubDate>Tue, 09 Jun 2026 12:00:00 +0800</pubDate>
-      <guid isPermaLink="true">https://niflhum.top/garden/research/know-the-road-to-hell/</guid>
     </item>
   </channel>
 </rss>
