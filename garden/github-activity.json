@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-11T14:51:06.424Z",
+  "updated": "2026-12-11T14:51:58.539Z",
   "repos": [
     {
+      "name": "niflhum.github.io",
+      "description": "🏠 Niflhum的个人网站——Hexo博客 + VitePress数字花园 + 自定义���页，Lo Scrittoio暗暖书房主题 ",
+      "language": "HTML",
+      "stars": 0,
+      "pushed_at": "2026-12-11T14:51:11Z",
+      "url": "https://github.com/niflhum/niflhum.github.io"
+    },
+    {
       "name": "machiavelli-skill",
-      "description": "基于马基雅维利全集蒸馏而成的 AI 数字分身 / A conversational digital twin of Niccol�� Machiavelli distilled from his co",
+      "description": "基于马基雅维利全集蒸馏而成的 AI 数字分身 / A conversational digital twin of Niccolò Machiavelli distilled from his com",
       "language": "JavaScript",
       "stars": 5,
       "pushed_at": "2026-12-07T14:45:25Z",
       "url": "https://github.com/niflhum/machiavelli-skill"
-    },
-    {
-      "name": "niflhum.github.io",
-      "description": "🏠 Niflhum的个人网站——Hexo博客 + VitePress数字花园 + 自定义首页，Lo Scrittoio暗暖书房主题 ",
-      "language": "HTML",
-      "stars": 0,
-      "pushed_at": "2026-11-02T04:51:56Z",
-      "url": "https://github.com/niflhum/niflhum.github.io"
     },
     {
       "name": "machiavelli-library",
