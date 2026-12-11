@@ -5,8 +5,15 @@
     <link>https://niflhum.top/garden/</link>
     <description>Niflhum的个人数字花园 — 马基雅维利实效真理</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 02 Nov 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://niflhum.top/garden/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>他们吊我六次，然后又来问我讨主意——一个被忘恩负义咬过的人，谈这笔账</title>
+      <link>https://niflhum.top/garden/research/ingratitude/</link>
+      <description>来自佛罗伦萨的来信。</description>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://niflhum.top/garden/research/ingratitude/</guid>
+    </item>
     <item>
       <title>武装的先知——为什么说服人容易，让人坚信却要命地难</title>
       <link>https://niflhum.top/garden/research/armed-prophet/</link>
@@ -139,13 +146,6 @@
       <description>在文艺复兴时期的意大利，当一个城邦被外国军队洗劫、当一支军队在战场上一触即溃、当一个共和国陷入内乱，最常见的声音是什么？&quot;士兵不行。&quot;&quot;人民懦弱。&quot;&quot;运气不好。&quot;马基雅维利用他全部的政治著作，对所有这些声音给出了同一个回答：住口。不是民众的错。是你的错。</description>
       <pubDate>Sun, 14 Jun 2026 12:00:00 +0800</pubDate>
       <guid isPermaLink="true">https://niflhum.top/garden/research/dont-blame-the-people/</guid>
-    </item>
-    <item>
-      <title>致困惑的年轻人——关于普通人、成功和那属于你的一半</title>
-      <link>https://niflhum.top/garden/seeds/ordinary-success/</link>
-      <description>你问我的那些问题——「普通人应该追求成功吗」「伟人是不是天生注定的」——在读你这封信的时候，我停了一下。</description>
-      <pubDate>Wed, 10 Jun 2026 12:00:00 +0800</pubDate>
-      <guid isPermaLink="true">https://niflhum.top/garden/seeds/ordinary-success/</guid>
     </item>
   </channel>
 </rss>

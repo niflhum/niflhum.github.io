@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Niflhum 的项目 — 马基雅维利原文图书馆、AI 数字分身 skill、OCR 工具等">
+<title>项目 — Niflhum</title>
+<!-- Open Graph -->
+<meta property="og:title" content="项目 — Niflhum">
+<meta property="og:description" content="Niflhum 的项目 — 马基雅维利原文图书馆、AI 数字分身 skill、OCR 工具等">
+<meta property="og:url" content="https://niflhum.top/projects/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Niflhum">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="项目 — Niflhum">
+<meta name="twitter:description" content="Niflhum 的项目 — 马基雅维利原文图书馆、AI 数字分身 skill、OCR 工具等">
+<meta name="theme-color" content="#1a1410">
+<link href="/assets/common.css" rel="stylesheet">
+<style>
+  .page { max-width:680px; width:100%; padding:2.5rem 2rem 3rem }
+  h1 {
+    font-family:Georgia,"Noto Serif SC",serif;
+    font-size:2rem; font-weight:400; color:var(--heading);
+    margin-bottom:1.5rem; letter-spacing:-0.5px;
+  }
+
+  /* Featured Projects */
+  .project-grid { display:grid; grid-template-columns:1fr 1fr; gap:0.8rem; margin-bottom:2rem }
+  .project-card {
+    display:block; background:var(--card); border:1px solid var(--border);
+    padding:1.2rem; text-decoration:none; color:var(--text);
+    transition:all 0.25s;
+  }
+  .project-card:hover { border-color:var(--accent); background:var(--card-hover); transform:translateY(-2px); box-shadow:0 4px 12px rgba(0,0,0,0.3) }
+  .project-card h2 { font-size:0.95rem; font-weight:500; color:var(--heading); margin-bottom:0.3rem }
+  .project-card p { font-size:0.82rem; color:var(--text); margin-top:0.2rem }
+  .project-card .lang-tag {
+    display:inline-block; font-size:0.6rem; color:var(--accent);
+    background:var(--tag-bg); padding:0.1rem 0.35rem;
+    margin-top:0.4rem; border:1px solid var(--border);
+  }
+
+  /* More repos */
+  .section-label {
+    font-size:0.7rem; color:var(--muted); text-transform:uppercase;
+    letter-spacing:0.12em; margin:2rem 0 0.8rem; font-weight:500;
+  }
+  .gh-repo {
+    display:block; padding:0.7rem 0.8rem; border-bottom:1px solid var(--divider);
+    text-decoration:none; color:var(--text); font-size:0.85rem;
+    transition:all 0.2s;
+  }
+  .gh-repo:hover { background:var(--card); color:var(--heading) }
+  .gh-repo .name { color:var(--heading); font-weight:500 }
+  .gh-repo .desc { color:var(--muted); font-size:0.75rem; margin-top:0.15rem }
+  .gh-repo .lang-tag {
+    display:inline-block; font-size:0.6rem; color:var(--accent);
+    background:var(--tag-bg); padding:0.1rem 0.3rem;
+    margin-left:0.4rem; border:1px solid var(--border);
+  }
+
+  footer { margin-top:auto; padding:2rem; color:var(--muted); font-size:0.8rem; text-align:center; width:100% }
+  footer a { color:var(--muted); text-decoration:none }
+  footer a:hover { color:var(--accent) }
+  /* 不蒜子浏览量统计（页脚展示，加载失败不影响页面其余部分） */
+  footer .stats { margin-top:0.6rem; font-size:0.72rem }
+  footer .stats span { color:var(--heading) }
+
+  @media(max-width:600px){
+    .page { padding:1.5rem 1rem 2rem }
+    .project-grid { grid-template-columns:1fr }
+    h1 { font-size:1.6rem }
+  }
+</style>
+</head>
+<body>
+
+<!-- Global Nav -->
+<nav class="site-nav">
+  <a href="/" class="brand">Niflhum</a>
+  <span class="sep">·</span>
+  <a href="/garden/">缪斯花园</a>
+  <a href="/projects/" class="current">项目</a>
+  <a href="/machiavelli-library/">图书馆</a>
+</nav>
+
+<div class="page">
+  <h1>项目</h1>
+
+  <div class="project-grid">
+    <a href="/siege-of-jerusalem/" class="project-card">
+      <h2>耶路撒冷之围 · 中文规则</h2>
+      <p>《The Siege of Jerusalem》兵棋规则书中文版 · 在线阅读</p>
+      <span class="lang-tag">HTML</span>
+    </a>
+    <a href="https://github.com/niflhum/machiavelli-library" class="project-card">
+      <h2>machiavelli-library</h2>
+      <p>17 本马基雅维利著作中英双语原文库，可检索</p>
+      <span class="lang-tag">Markdown</span>
+    </a>
+    <a href="https://github.com/niflhum/machiavelli-skill" class="project-card">
+      <h2>machiavelli-skill</h2>
+      <p>AI 马基雅维利数字分身 · 17 信条 · 14 案例</p>
+      <span class="lang-tag">Markdown</span>
+    </a>
+    <a href="https://github.com/niflhum/gwsw" class="project-card">
+      <h2>gwsw</h2>
+      <p>纯浏览器端 OCR 文字识别工具</p>
+      <span class="lang-tag">JavaScript</span>
+    </a>
+    <a href="https://github.com/niflhum/niflhum.github.io" class="project-card">
+      <h2>niflhum.top</h2>
+      <p>个人网站 · 数字花园 · 暗暖书房主题</p>
+      <span class="lang-tag">HTML/CSS</span>
+    </a>
+  </div>
+
+  <div class="section-label">更多仓库</div>
+  <div id="gh-dynamic"></div>
+</div>
+
+<footer>
+  <a href="https://github.com/niflhum">GitHub 全部仓库 →</a>
+  <p class="stats">本站总访问量 <span id="busuanzi_value_site_pv"></span> 次 · 访客 <span id="busuanzi_value_site_uv"></span> 人</p>
+</footer>
+
+<!-- 不蒜子浏览量统计（async 加载，服务不可用时静默失效，不影响页面） -->
+<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+<script>
+  const CURATED = ['machiavelli-library','machiavelli-skill','gwsw','niflhum.github.io'];
+  // XSS 防护：外部数据注入 innerHTML 前必须经 esc() 转义（OWASP XSS Prevention）
+  function esc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, c => ({
+      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+    })[c]);
+  }
+  fetch('/garden/github-activity.json')
+    .then(r => r.json())
+    .then(data => {
+      if (!data.repos || !data.repos.length) return;
+      const others = data.repos.filter(r => !CURATED.includes(r.name));
+      if (!others.length) return;
+      document.getElementById('gh-dynamic').innerHTML = others.map(r =>
+        `<a href="${esc(r.url)}" class="gh-repo" target="_blank">
+          <span class="name">${esc(r.name)}</span>
+          ${r.language ? '<span class="lang-tag">'+esc(r.language)+'</span>' : ''}
+          ${r.stars ? ' <span style="color:var(--muted);font-size:0.7rem">★'+esc(r.stars)+'</span>' : ''}
+          <div class="desc">${esc(r.description||'')}</div>
+        </a>`).join('');
+    }).catch(()=>{});
+</script>
+</body>
+</html>
