@@ -5,8 +5,15 @@
     <link>https://niflhum.top/garden/</link>
     <description>Niflhum的个人数字花园 — 马基雅维利实效真理</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://niflhum.top/garden/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>他把手放在狗耳朵上——关于谄媚者，以及怎样让真话走到你面前</title>
+      <link>https://niflhum.top/garden/research/flatterers/</link>
+      <description>来自佛罗伦萨的来信。</description>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://niflhum.top/garden/research/flatterers/</guid>
+    </item>
     <item>
       <title>刀还没拔出来，秘密先漏了——关于阴谋，一份失败率最高的行动手册</title>
       <link>https://niflhum.top/garden/research/conspiracy/</link>
@@ -139,13 +146,6 @@
       <description>1513 年 6 月 20 日，被流放乡下的马基雅维利给驻罗马大使弗朗切斯科·韦托里写了一封信。信的开头很平常——几周前他写过一封信回复韦托里关于法西停战协定的讨论，之后没有回音，他听说韦托里归期推迟，就决定&quot;用这封信来拜访您&quot;。接着，他说了这样一段话：</description>
       <pubDate>Sun, 21 Jun 2026 12:00:00 +0800</pubDate>
       <guid isPermaLink="true">https://niflhum.top/garden/research/if-i-were-the-pope/</guid>
-    </item>
-    <item>
-      <title>御下之道（续）——裸身的中层：当「领导」二字没有牙齿的时候</title>
-      <link>https://niflhum.top/garden/seeds/naked-manager/</link>
-      <description>收到你的投递，我在书房里来回走了三圈。不是因为困惑，而是因为你提出的问题恰好是我用了半辈子想说清楚的事。你们那位发言人说处长是「首席工作人员」、副处长是「头号大头兵」——这个说法让我想起我在《君主论》里说过的一句完全相反的话，但我先按下不表。先让我们弄清楚一件事：</description>
-      <pubDate>Sun, 14 Jun 2026 12:00:00 +0800</pubDate>
-      <guid isPermaLink="true">https://niflhum.top/garden/seeds/naked-manager/</guid>
     </item>
   </channel>
 </rss>
