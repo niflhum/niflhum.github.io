@@ -5,8 +5,15 @@
     <link>https://niflhum.top/garden/</link>
     <description>Niflhum的个人数字花园 — 马基雅维利实效真理</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:00:00 +0800</lastBuildDate>
     <atom:link href="https://niflhum.top/garden/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>他被用了十四年，薪水一次没涨——关于君主怎样选大臣，以及一份没人替他兑现的契约</title>
+      <link>https://niflhum.top/garden/research/ministers/</link>
+      <description>来自佛罗伦萨的来信。</description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0800</pubDate>
+      <guid isPermaLink="true">https://niflhum.top/garden/research/ministers/</guid>
+    </item>
     <item>
       <title>他把手放在狗耳朵上——关于谄媚者，以及怎样让真话走到你面前</title>
       <link>https://niflhum.top/garden/research/flatterers/</link>
@@ -139,13 +146,6 @@
       <description>想象一下：你正在写一本关于君主应该如何统治的书。在这本书的前十四章里，你讨论了君主国的类型、军队的构成、君主应有的品质。然后，你来到第十五章。</description>
       <pubDate>Mon, 22 Jun 2026 12:00:00 +0800</pubDate>
       <guid isPermaLink="true">https://niflhum.top/garden/research/effectual-truth/</guid>
-    </item>
-    <item>
-      <title>假如我是教皇——马基雅维利如何走进对手的头脑</title>
-      <link>https://niflhum.top/garden/research/if-i-were-the-pope/</link>
-      <description>1513 年 6 月 20 日，被流放乡下的马基雅维利给驻罗马大使弗朗切斯科·韦托里写了一封信。信的开头很平常——几周前他写过一封信回复韦托里关于法西停战协定的讨论，之后没有回音，他听说韦托里归期推迟，就决定&quot;用这封信来拜访您&quot;。接着，他说了这样一段话：</description>
-      <pubDate>Sun, 21 Jun 2026 12:00:00 +0800</pubDate>
-      <guid isPermaLink="true">https://niflhum.top/garden/research/if-i-were-the-pope/</guid>
     </item>
   </channel>
 </rss>
